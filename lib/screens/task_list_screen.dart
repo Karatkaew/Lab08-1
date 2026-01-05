@@ -102,7 +102,7 @@ class _TaskListScreenState extends State<TaskListScreen> {
               itemBuilder: (context, index) {
                 final task = _tasks[index];
                 return TaskItem(
-                   key: ValueKey(task.id),
+                  key: ValueKey(task.id),
                   task: task,
                   onToggle: (value) => _toggleTask(index, value),
                 );

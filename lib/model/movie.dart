@@ -1,4 +1,4 @@
-
+// ไฟล์: ../model/movie.dart
 
 class Movie {
   final String id;
